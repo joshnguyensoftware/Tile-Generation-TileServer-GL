@@ -3,3 +3,4 @@ dataGeneration/data/
 .env
 .DS_Store
 .vscode/
+outputTiles.mbtiles
