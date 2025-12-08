@@ -1,0 +1,38 @@
+{
+  "version": 8,
+  "name": "EROAD Preview",
+  "sources": {
+    "nz_data": {
+      "type": "vector",
+      "url": "mbtiles://{nz_tiles}"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": { "background-color": "rgba(0, 0, 0, 0)" }
+    },
+    {
+      "id": "geofences",
+      "type": "fill",
+      "source": "nz_data",
+      "source-layer": "geofences",
+      "paint": { "fill-color": "rgba(255, 0, 0, 0.4)", "fill-outline-color": "red" }
+    },
+    {
+      "id": "trips",
+      "type": "line",
+      "source": "nz_data",
+      "source-layer": "trips",
+      "paint": { "line-color": "blue", "line-width": 2 }
+    },
+    {
+      "id": "stops",
+      "type": "circle",
+      "source": "nz_data",
+      "source-layer": "stops",
+      "paint": { "circle-color": "green", "circle-radius": 3 }
+    }
+  ]
+}

@@ -47,7 +47,7 @@ public class NzProfile implements Profile{
         Planetiler.create(Arguments.fromArgs(args))
             .setProfile(new NzProfile())
             .addGeoJsonSource("nz_source", Path.of("../dataGeneration/data/sampleData.geojson"))
-            .overwriteOutput("outputTiles")
+            .overwriteOutput("outputTiles.mbtiles")
             .run();
             
     }
